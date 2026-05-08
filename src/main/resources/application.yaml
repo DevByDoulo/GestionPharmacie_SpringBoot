@@ -1,0 +1,14 @@
+spring:
+  application:
+    name: GestionPharmacie
+  profiles:
+    active: ${SPRING_PROFILES_ACTIVE:mysql,dev}
+    include: ${APPRENANT_EMAIL:doulo}
+
+server:
+  port: ${PORT:8080}
+
+logging:
+  level:
+    root: INFO
+    com.isep.gestionpharmacie: DEBUG
